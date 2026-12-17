@@ -14,7 +14,7 @@ section{padding:30px 16px}
 </head>
 <body>
 <header><h1>Dun Fitness</h1><a href="about.html">About us</a></header>
-<img src="https://dunfitness.ca/media/image/hero-bg-poster.jpg" alt="Dun Fitness gym">
+<img src="[https://dunfitness.ca/media/image/hero-bg-poster.jpg" alt="Dun Fitness gym](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgN6d8qZazFV6hW6pmAiGutP7jYbqrCrP0g2HHkiCPfg&s=10)">
 <section>
   <h2>Your space, your pace</h2>
   <p>24/7 gym in North York, serving Toronto, Markham and Scarborough.</p>
