@@ -16,9 +16,6 @@ section{padding:30px 16px}
   <h1>Dun Fitness</h1>
   <a href="index.html">Home</a> | <a href="about.html">About us</a> | <a href="blog.html">Blog</a>
 </header>
-
-<img class="photo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVLDGaWXqe_BGi4jYVCNIohkXyN7ONUZo8S2HLwdxPQA&amp;s" alt="Dun Fitness gym">
-
 <section>
   <h2>Your space, your pace</h2>
   <p>24/7 gym in North York, serving Toronto, Markham and Scarborough.</p>
