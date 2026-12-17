@@ -26,8 +26,5 @@ main{flex:1;width:100%;max-width:700px;margin:0 auto;padding:20px;box-sizing:bor
   <a href="https://dunfitness.ca/membership">Join now</a>
 </main>
   
-
-
-<footer>3550 Victoria Park Ave, North York, ON M2H 2N5 | 416-494-1232</footer>
 </body>
 </html>
