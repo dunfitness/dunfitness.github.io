@@ -18,9 +18,6 @@ main{flex:1;width:100%;max-width:700px;margin:0 auto;padding:20px;box-sizing:bor
   <h1>Dun Fitness Blog</h1>
   <a href="index.html">Home</a> | <a href="about.html">About us</a> | <a href="blog.html">Blog</a>
 </header>
-  <h1>Dun Fitness</h1>
-  <a href="index.html">Home</a> | <a href="about.html">About us</a> | <a href="blog.html">Blog</a>
-</header>
 <section>
   <h2>Your space, your pace</h2>
   <p>24/7 gym in North York, serving Toronto, Markham and Scarborough.</p>
